@@ -1,0 +1,43 @@
+[
+    {
+        "iconUrl": "https://www.hdfilmcehennemi.nl/assets/front/img/logo-hdf.png",
+        "fileHash": "sha256-279cd0972a29c3c5d094cace00bce8203af47ba7d63c52415b648468c974b118",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/bengutamga/csrepo",
+        "fileSize": 25923,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "denememe"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 3,
+        "internalName": "Hdfilmcehennemi",
+        "description": "Hdfilmcehennemi - HD film izle",
+        "url": "https://raw.githubusercontent.com/bengutamga/csrepo/builds/Hdfilmcehennemi.cs3",
+        "name": "Hdfilmcehennemi"
+    },
+    {
+        "iconUrl": "https://webteizle.info/i/logo.webp",
+        "fileHash": "sha256-187cbc3176342f288067b35ea26460935c4dc11aba9effa0fb55adc9e57d57e3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/bengutamga/csrepo",
+        "fileSize": 27826,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "denememe"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 3,
+        "internalName": "Webteizle",
+        "description": "Webteizle - T\u00c3\u0192\u00c2\u00bcrk\u00c3\u0192\u00c2\u00a7e dublaj ve altyaz\u00c3\u201e\u00c2\u00b1l\u00c3\u201e\u00c2\u00b1 film ar\u00c3\u2026\u00c5\u00b8ivi",
+        "url": "https://raw.githubusercontent.com/bengutamga/csrepo/builds/Webteizle.cs3",
+        "name": "Webteizle"
+    }
+]
