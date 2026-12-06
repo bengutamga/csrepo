@@ -1,7 +1,7 @@
-version = 2
+version = 3
 
 cloudstream {
-    description = "Webteizle - TÃ¼rkÃ§e dublaj ve altyazÄ±lÄ± film arÅŸivi"
+    description = "Webteizle - TÃƒÂ¼rkÃƒÂ§e dublaj ve altyazÃ„Â±lÃ„Â± film arÃ…Å¸ivi"
     authors = listOf("denememe")
 
     // 0: Down, 1: Ok, 2: Slow, 3: Beta-only
