@@ -15,10 +15,15 @@ https://raw.githubusercontent.com/bengutamga/csrepo/master/repo.json
 | Modül | Site | Durum | Türler |
 |---|---|---|---|
 | `Webteizle` | https://webteizle.info | Ok | Film |
-| `Hdfilmcehennemi` | https://www.hdfilmcehennemi.nl | Ok | Film |
+| `Hdfilmcehennemi` | https://www.hdfilmcehennemi.nl | Cloudflare | Film |
 
-> Her iki site de Cloudflare arkasında. Bazı ISS/IP'lerde Cloudflare doğrulaması
-> çıkabilir; bu durumda eklenti boş sonuç döner.
+> **Webteizle:** arama, detay ve oynatıcı çalışıyor. Ancak site, bazı video
+> sağlayıcılarını (Ok.Ru, FileMoon, Netu, Dzen, FHD) Cloudflare Turnstile ile
+> kapatıyor; o filmlerde sadece VidMoly gibi açık kaynaklar oynatılabiliyor.
+>
+> **Hdfilmcehennemi:** site tüm sayfaları Cloudflare "managed challenge" ile
+> koruyor; tarayıcı dışı istemciler 403 alıyor. Eklenti hazır ama bu ağdan
+> doğrulanamadı.
 
 ## Geliştirme
 
