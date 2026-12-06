@@ -1,0 +1,8 @@
+{
+  "name": "Türkçe Eklentiler",
+  "description": "Türkçe içerik sağlayıcıları",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/bengutamga/csrepo/builds/plugins.json"
+  ]
+}
